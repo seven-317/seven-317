@@ -66,17 +66,17 @@ Full-stack developer and founder based in Taiwan. I build products from frontend
 
 TypeScript   --> 614,066 lines
 Python       --> 186,951 lines
-Dart         --> 68,893 lines
+Dart         --> 69,074 lines
 JavaScript   --> 26,781 lines
-Java         --> 24,200 lines
+Java         --> 24,389 lines
 Swift        --> 18,358 lines
 Kotlin       --> 5,512 lines
-CMake        --> 1,023 lines
-C++          --> 995 lines
+CMake        --> 1,101 lines
+C++          --> 1,081 lines
 Rust         --> 969 lines
-Others       --> 40,202 lines
+Others       --> 40,271 lines
 
-[ TOTAL LINES OF CODE: 987,950 ]
+[ TOTAL LINES OF CODE: 988,553 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
 

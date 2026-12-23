@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "1.98",
-  "elapsed_seconds"    : 14.1685891151428,
-  "n_files"            : 6274,
-  "n_lines"            : 1223504,
-  "files_per_second"   : 442.810497856459,
-  "lines_per_second"   : 86353.2699026728,
+  "elapsed_seconds"    : 14.3376219272614,
+  "n_files"            : 6285,
+  "n_lines"            : 1224272,
+  "files_per_second"   : 438.357213761495,
+  "lines_per_second"   : 85388.7768983632,
   "report_file"        : "output/cloc-output.json"},
 "TypeScript" :{
   "nFiles": 3361,
@@ -18,20 +18,20 @@
   "comment": 2616,
   "code": 186951},
 "Dart" :{
-  "nFiles": 1001,
-  "blank": 8705,
+  "nFiles": 1003,
+  "blank": 8714,
   "comment": 3648,
-  "code": 68893},
+  "code": 69074},
 "JavaScript" :{
   "nFiles": 427,
   "blank": 3081,
   "comment": 1969,
   "code": 26781},
 "Java" :{
-  "nFiles": 429,
-  "blank": 5356,
+  "nFiles": 432,
+  "blank": 5370,
   "comment": 14997,
-  "code": 24200},
+  "code": 24389},
 "Vuejs Component" :{
   "nFiles": 111,
   "blank": 770,
@@ -68,20 +68,20 @@
   "comment": 24,
   "code": 2022},
 "CMake" :{
-  "nFiles": 24,
-  "blank": 264,
-  "comment": 119,
-  "code": 1023},
+  "nFiles": 26,
+  "blank": 288,
+  "comment": 148,
+  "code": 1101},
+"C++" :{
+  "nFiles": 10,
+  "blank": 247,
+  "comment": 123,
+  "code": 1081},
 "Maven" :{
   "nFiles": 8,
   "blank": 129,
   "comment": 79,
   "code": 1001},
-"C++" :{
-  "nFiles": 7,
-  "blank": 225,
-  "comment": 108,
-  "code": 995},
 "Rust" :{
   "nFiles": 9,
   "blank": 118,
@@ -112,6 +112,11 @@
   "blank": 20,
   "comment": 2,
   "code": 148},
+"Windows Resource File" :{
+  "nFiles": 2,
+  "blank": 46,
+  "comment": 58,
+  "code": 138},
 "Bourne Again Shell" :{
   "nFiles": 1,
   "blank": 19,
@@ -132,11 +137,6 @@
   "blank": 34,
   "comment": 16,
   "code": 80},
-"Windows Resource File" :{
-  "nFiles": 1,
-  "blank": 23,
-  "comment": 29,
-  "code": 69},
 "INI" :{
   "nFiles": 4,
   "blank": 15,
@@ -173,7 +173,7 @@
   "comment": 2,
   "code": 4},
 "SUM": {
-  "blank": 98687,
-  "comment": 136867,
-  "code": 987950,
-  "nFiles": 6274} }
+  "blank": 98779,
+  "comment": 136940,
+  "code": 988553,
+  "nFiles": 6285} }
