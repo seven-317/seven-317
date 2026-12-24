@@ -74,9 +74,9 @@ Kotlin       --> 5,512 lines
 CMake        --> 1,101 lines
 C++          --> 1,081 lines
 Rust         --> 969 lines
-Others       --> 40,271 lines
+Others       --> 39,344 lines
 
-[ TOTAL LINES OF CODE: 988,553 ]
+[ TOTAL LINES OF CODE: 987,626 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
 
